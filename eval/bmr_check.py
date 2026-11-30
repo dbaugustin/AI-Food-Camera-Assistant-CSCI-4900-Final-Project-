@@ -1,6 +1,6 @@
 """Hand-check the diet_planner math (Mifflin-St Jeor) for one profile.
 Edit PROFILE, run `python3 eval/bmr_check.py`, and compare with the skill's reply."""
-PROFILE = dict(sex="male", age=22, height_cm=178, weight_kg=80, activity="moderate", goal="lose fat")
+PROFILE = dict(sex="male", age=21, height_cm=180.3, weight_kg=68.0, activity="very active", goal="lose fat")  # 5ft11, 150 lb
 
 FACT = {"sedentary": 1.2, "light": 1.375, "moderate": 1.55, "very active": 1.725}
 ADJ = {"lose fat": -400, "maintain": 0, "build muscle": 250}
